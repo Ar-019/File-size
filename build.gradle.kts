@@ -20,5 +20,4 @@ dependencies {
 }
 
 application {
-    mainClass.set("FilesizeKt") // main fonksiyonunun bulunduğu dosya adı
 }
